@@ -56,8 +56,8 @@ The main dashboard provides a high-level view of sales performance.
 - Buying Group
 - Color
 
-![Dashboard Preview](dashboard-1)
-![Dashboard Preview](dashboard-2)
+![Dashboard Preview](dashboard-1.png)
+![Dashboard Preview](dashboard-2.png)
 
 ### 2. Product Details Dashboard
 
